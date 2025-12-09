@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">P6 ScrollView Glide</string>
+    <string name="titulo_moto">Yamaha MT-09</string>
+    <string name="subtitulo">El Lado Oscuro de Japón</string>
+
+    <string name="descripcion_moto">
+        La MT-09 original fue un diseño japonés completamente nuevo que trajo emoción real y pura al mundo de las motocicletas. Inspiró a una nueva generación de conductores y cambió el curso de la historia.\n\n
+        Con su motor CP3 de 890 cc de alto par y su chasis de aluminio ligero, la MT-09 es la Hyper Naked definitiva. Diseñada para dominar la calle, cuenta con ayudas electrónicas sensibles a la inclinación y un diseño agresivo de "doble ojo".\n\n
+        El ADN del Lado Oscuro de Japón garantiza una aceleración brutal y una agilidad extrema. La posición de conducción erguida te da el control total, mientras que la suspensión ajustable permite conquistar cualquier carretera.\n\n
+        Características principales:\n
+        - Motor CP3 de 890cc EU5\n
+        - Chasis ligero de aluminio CF die-cast\n
+        - Diseño y estilo de nueva generación\n
+        - IMU de 6 ejes más ayudas para el conductor\n
+        - Pantalla TFT a todo color de 3,5 pulgadas\n
+        - Faro LED bifuncional compacto
+    </string>
+</resources>
